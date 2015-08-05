@@ -1,2 +1,4 @@
-This is the User Manual for kbWar - a Monte-Carlo simulation of the card game War.
+# kbWar User Guide
+
+This will be a brief user guide with a few screenshots.
 
