@@ -25,7 +25,9 @@ Here is a screenshot of the play in the middle of an 8-player game:
 Besides interacting with individual games, the user can run a monte-carlo simulation, computing thousands and even millions of games very quickly.  A summary of the games is then displayed.  The program can also output a *.csv file allowing the user to process the results of the simulation in another program (like Excel or Google Sheets).
 
 Here is a screenshot of the program after a one million game simulation:
+
 ![kbWar 1,000,000 Games Output](http://i.imgur.com/jFPJ5iu.png)
 
 Using the output file created by this program we were able to compute this probability distribution for the number of turns in a game using Excel:
+
 ![The Probability Distribution for the Number of Turns in a Game of War (the card game)](http://i.imgur.com/GJrZyB0.png?1)
