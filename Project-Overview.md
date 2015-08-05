@@ -3,8 +3,13 @@
 This is a short overview for the kbWar project.
 
 ## Summary
+The kbWar program is an interactive simulation of the card game War.  It allows the user to play with up to 26 players.  You can play the game one turn at a time, or have it run quickly to see how the cards fall.  Alternatively you can run thousands or even millions of games and see a summary of them all.
 
-## History
+## Background
+
+After playing the simple card game with my 7-year-old daughter, I had several questions. Questions like, how long does a typical game last? How often do you get a WAR (tie)? How often do you get a double WAR? Can you ever have an unending game? I decided to write a program to find answers to these questions.
+
+Also, I’ve never used GitHub before, but I’ve heard this is the place to host your code, so I thought I might as well try it out.
 
 ## Current Program
 
