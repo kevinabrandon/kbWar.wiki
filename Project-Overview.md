@@ -3,7 +3,7 @@
 This is a short overview for the kbWar project.
 
 ## Summary
-The kbWar program is an interactive simulation of the card game War.  It allows the user to play with up to 26 players.  You can play the game one turn at a time, or have it run quickly to see how the cards fall.  Alternatively you can run thousands or even millions of games and see a summary of them all.
+The kbWar program is an interactive simulation of the [card game War](https://en.wikipedia.org/wiki/War_(card_game)).  It allows the user to play with up to 26 players.  You can play the game one turn at a time, or have it run quickly to see how the cards fall.  Alternatively you can run thousands or even millions of games and see a summary of them all.
 
 ## Background
 
