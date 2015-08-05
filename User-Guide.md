@@ -2,6 +2,7 @@
 This is the user guide for the kbWar v1.1 program.
 
 ## Overview
+![kbWar 8-Player Game](http://i.imgur.com/Bbd44yP.png?1)
 
 ## Controls
 ### Interactive Controls
