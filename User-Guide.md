@@ -14,6 +14,7 @@ This is the user guide for the kbWar v1.1 program.
 #### Shuffle Winnings Check Box
 #### Show Empty Hands? Check Box
 ### Auto Throw
+![kbWar Auto Throw](http://i.imgur.com/Oxzs1Vy.png)
 #### Auto-Throw Button
 #### Auto-Throw Sleep (ms) Number Box
 ### Monte-Carlo Simulation
