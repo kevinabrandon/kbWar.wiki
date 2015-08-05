@@ -1,6 +1,6 @@
 # kbWar Project Overview
 
-This is a short project overview.
+This is a short overview for the kbWar project.
 
 ## Summary
 
