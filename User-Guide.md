@@ -24,11 +24,15 @@ This is the user guide for the kbWar v1.1 program.
 #### Number of Games to Play Number Box
 #### Number of Threads Number Box
 #### Output Files and Verbose Check Boxes
+#### Cancel Button
 ## Displays
 ### Decks and Hands
+![kbWar Active Hands](http://i.imgur.com/iXLb1mw.png)
 ### Counters
+![kbWar Counters](http://i.imgur.com/OU7u8by.png)
 ### Most Recently Won Cards
+![kbWar Most Recently Won Cards](http://i.imgur.com/naJPIMH.png)
 ### Simulation Output
+![kbWar Simulation Output](http://i.imgur.com/rVJYg2S.png)
 ## Output Files
-
 
